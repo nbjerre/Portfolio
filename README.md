@@ -8,6 +8,19 @@ styrer arbejdet, tester på rigtige enheder og retter til, indtil det virker i p
 
 ---
 
+## 🤖 AI Survival Agent (machine learning)
+En AI-agent, der selv lærer at overleve i 30 minutter i et spil, jeg har lavet i Godot.
+Agenten styres af et neuralt netværk og lærer ved forsøg og fejl (reinforcement learning / Deep Q-Learning).
+Spillet og AI'en taler sammen i realtid over en netværksforbindelse.
+
+- **Teknik:** Python, PyTorch, Godot (C#/.NET 8), TCP-sockets, Matplotlib
+- **Det jeg designede:** belønningssystemet (overlev længe, undgå skade, hold afstand, undgå hjørner),
+  prioriteret genafspilning af erfaringer og en udforskning, der langsomt aftager
+- **Resultat:** overlevelsestiden stiger støt under træningen, til agenten når målet på 30 minutter
+- 📂 Repo og grafer: [nbjerre/AI-Survival-Agent](https://github.com/nbjerre/AI-Survival-Agent)
+
+<img src="https://github.com/user-attachments/assets/69384406-db86-4869-bc29-9a48f215ecd5" width="560" alt="Den trænede agent overlever i spillet">
+
 ## ⚡ Elpris på uret (Wear OS)
 En lille boks på urskiven på mit OnePlus Watch 2, der viser hvad strømmen koster **lige nu**,
 med alt inkluderet (spotpris, nettarif, afgifter og moms). Buen skifter fra grøn til rød efter prisen.
@@ -55,5 +68,5 @@ sat op til en anden person, med vejledning til overlevering.
 ---
 
 ## Kompetencer
-AI-assisteret udvikling (Claude Code) · Automatisering · Python · Kotlin/Android · HTML/JavaScript ·
+AI-assisteret udvikling (Claude Code) · Machine learning (PyTorch, reinforcement learning) · Automatisering · Python · C#/.NET · Godot · Kotlin/Android · HTML/JavaScript ·
 Raspberry Pi og Linux · Docker · Home Assistant · Test på rigtige enheder · Projektstyring fra idé til udgivelse
