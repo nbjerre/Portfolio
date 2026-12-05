@@ -4,7 +4,7 @@ Hej! Her viser jeg et udvalg af de projekter, jeg har bygget i min fritid.
 Jeg arbejder med **AI-værktøjer (Claude Code)** som udviklingspartner: jeg finder på idéen,
 styrer arbejdet, tester på rigtige enheder og retter til, indtil det virker i praksis.
 
-> Kun elpris-uret har kode her. Resten er private projekter, som jeg gerne viser frem ved en samtale.
+> AI-agenten og elpris-uret har deres egne offentlige repoer. Resten er private projekter, som jeg gerne viser frem ved en samtale.
 
 ---
 
@@ -29,7 +29,7 @@ med alt inkluderet (spotpris, nettarif, afgifter og moms). Buen skifter fra grø
 - **Udfordringer jeg løste:** uret sendte data via telefonen i stedet for WiFi, tjenesten afviste for mange
   kald (venter nu pænt), og baggrundshentningen blev afbrudt
 - **Strømvenligt:** henter kun priser 4 gange i døgnet, prisen skifter selv hver time
-- 📂 Koden: [`elpris-ur/`](elpris-ur/)
+- 📂 Repo: [nbjerre/elpris-ur](https://github.com/nbjerre/elpris-ur)
 
 <p>
   <img src="billeder/elpris-urskive.png" width="260" alt="Urskive med elprisen nu i midten">
