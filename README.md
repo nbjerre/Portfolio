@@ -18,12 +18,19 @@ med alt inkluderet (spotpris, nettarif, afgifter og moms). Buen skifter fra grø
 - **Strømvenligt:** henter kun priser 4 gange i døgnet, prisen skifter selv hver time
 - 📂 Koden: [`elpris-ur/`](elpris-ur/)
 
+<p>
+  <img src="billeder/elpris-urskive.png" width="260" alt="Urskive med elprisen nu i midten">
+  <img src="billeder/elpris-liste.png" width="260" alt="Liste med elpriser for de næste timer">
+</p>
+
 ## 🎁 Gift Grab (browserspil)
 Et pakkespil til julebordet med terninger, swipe og en hemmelig timer, og en kampagne mod Julemanden.
 6 kapitler og 18 baner. Balanceret efter playtest og pakket til udgivelse.
 
 - **Teknik:** HTML, CSS og JavaScript, virker på mobil
 - **Proces:** idé → prototype → playtest → balancering → udgivelse (version 1.1)
+
+<img src="billeder/gift-grab.png" width="560" alt="Skærmbilleder fra Gift Grab: butik, spillebord, kampagnekort og sejrsskærm">
 
 ## 🎬 Automatisk indholdskæde til sociale medier
 Et system, der henter klip fra Twitch, vælger de bedste ud fra hvor mange forskellige seere
