@@ -59,8 +59,6 @@ Roguelite med extraction: flyv ud, saml dele op og kom hjem i live.
 - **Teknik:** Godot 4, GDScript, Blender (low-poly modeller), AI-assisteret udvikling via MCP
 - **Proces:** spildesign-dokument → prototype → playtest, styret efter min egen procesbog fra idé til Google Play
 
-<img src="billeder/modelfly.png" width="560" alt="Modelfly fra spillet">
-
 ## 🥔 Kartoffelkontrol (eget AI-kontrolcenter, bruges dagligt)
 Mit eget AI-kontrolcenter: et hold af navngivne AI-hjælpere (Claude Code-agenter og skills),
 der bygger, tester og dokumenterer mine projekter. Én hjælper tester alt i en rigtig browser,
