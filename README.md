@@ -52,18 +52,32 @@ En lokal AI (kører på min egen maskine) svarer på kommentarer og laver rappor
 
 - **Teknik:** Python, FFmpeg, platformenes API'er, Ollama (lokal AI), planlagte opgaver
 
-## 🥔 Kartoffelkontrol (eget AI-kontrolcenter)
-En webapp på en Raspberry Pi, hvor jeg styrer mine AI-assistenter fra telefonen.
-Den har en opgavetavle (kanban), en knap der tænder PC'en hjemmefra (Wake-on-LAN),
-og et automatisk morgenoverblik over alle projekter.
+## ✈️ Modelfly-dogfighter (3D-spil, i gang)
+Et 3D-spil, hvor små modelfly kæmper indendørs i et børneværelse.
+Roguelite med extraction: flyv ud, saml dele op og kom hjem i live.
 
-- **Teknik:** Python-server, HTML/JavaScript, Raspberry Pi/Linux, Tailscale, cron og Windows-opgaver
+- **Teknik:** Godot 4, GDScript, Blender (low-poly modeller), AI-assisteret udvikling via MCP
+- **Proces:** spildesign-dokument → prototype → playtest, styret efter min egen procesbog fra idé til Google Play
+
+<img src="billeder/modelfly.png" width="560" alt="Modelfly fra spillet">
+
+## 🥔 Kartoffelkontrol (eget AI-kontrolcenter, bruges dagligt)
+Mit eget AI-kontrolcenter: et hold af navngivne AI-hjælpere (Claude Code-agenter og skills),
+der bygger, tester og dokumenterer mine projekter. Én hjælper tester alt i en rigtig browser,
+før det godkendes, og en anden giver mig et morgenoverblik over alle projekter.
+
+- **Webapp til telefon og PC:** chat med hjælperne, kanban-tavle, projektoverblik og morgenstatus
+- **Fjernstyring:** tænd PC'en hjemmefra (Wake-on-LAN) og sluk den igen via en Raspberry Pi
+- **Teknik:** Python-server, HTML/JavaScript (PWA), Raspberry Pi/Linux, Tailscale, Claude Code, Git, cron og Windows-opgaver
 
 ## 🏠 Smart hjem som gave
-Home Assistant på en lille server (Dell Wyse 5070) med et dashboard i kiosk-tilstand på en tablet,
-sat op til en anden person, med vejledning til overlevering.
+Et komplet smart hjem bygget som gave: Home Assistant i Docker på en lydløs, strømbesparende
+mini-PC (Dell Wyse 5070) og en væg-tablet i kiosk-tilstand med eget dashboard.
 
-- **Teknik:** Home Assistant, Docker Compose, Portainer, Nord Pool-elpriser
+- **Dashboard:** klikbar plantegning til lys og varme, elpriser med billigste tid til at lade elbilen, kameraer og vejr
+- **Smart detalje:** tablettens batteri holdes automatisk mellem 20 og 80 %, så det holder længere
+- **Overlevering:** sat op til en anden person, med vejledning
+- **Teknik:** Home Assistant, Docker Compose, Portainer, Debian, YAML, Mushroom-kort, ApexCharts, Nord Pool-elpriser
 
 ---
 
