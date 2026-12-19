@@ -1,34 +1,33 @@
 # Portfolio
 
 Hej! Her viser jeg et udvalg af de projekter, jeg har bygget i min fritid.
-Jeg arbejder med **AI-værktøjer (Claude Code)** som udviklingspartner: jeg finder på idéen,
-styrer arbejdet, tester på rigtige enheder og retter til, indtil det virker i praksis.
+Jeg bruger AI-værktøjer som Claude Code og Codex som udviklingspartnere. Jeg finder på idéerne,
+styrer arbejdet og tester løsningerne på de enheder, de skal bruges på.
 
-> AI-agenten og elpris-uret har deres egne offentlige repoer. Resten er private projekter, som jeg gerne viser frem ved en samtale.
+AI Survival Agent og Elpris på uret har egne offentlige repoer. Flere af de øvrige projekter
+kan jeg vise frem ved en samtale.
 
 ---
 
 ## 🤖 AI Survival Agent (machine learning)
 En AI-agent, der selv lærer at overleve i 30 minutter i et spil, jeg har lavet i Godot.
-Agenten styres af et neuralt netværk og lærer ved forsøg og fejl (reinforcement learning / Deep Q-Learning).
-Spillet og AI'en taler sammen i realtid over en netværksforbindelse.
+Agenten styres af et neuralt netværk og lærer ved forsøg og fejl med Deep Q-Learning.
+Spillet og agenten udveksler data i realtid over et netværk.
 
 - **Teknik:** Python, PyTorch, Godot (C#/.NET 8), TCP-sockets, Matplotlib
-- **Det jeg designede:** belønningssystemet (overlev længe, undgå skade, hold afstand, undgå hjørner),
-  prioriteret genafspilning af erfaringer og en udforskning, der langsomt aftager
-- **Resultat:** overlevelsestiden stiger støt under træningen, til agenten når målet på 30 minutter
+- **Det jeg designede:** belønninger for at overleve og undgå skade, genbrug af vigtige erfaringer og gradvist mindre udforskning
+- **Resultat:** agenten nåede målet på 30 minutter under træningen
 - 📂 Repo og grafer: [nbjerre/AI-Survival-Agent](https://github.com/nbjerre/AI-Survival-Agent)
 
 <img src="https://github.com/user-attachments/assets/69384406-db86-4869-bc29-9a48f215ecd5" width="560" alt="Den trænede agent overlever i spillet">
 
 ## ⚡ Elpris på uret (Wear OS)
-En lille boks på urskiven på mit OnePlus Watch 2, der viser hvad strømmen koster **lige nu**,
-med alt inkluderet (spotpris, nettarif, afgifter og moms). Buen skifter fra grøn til rød efter prisen.
+En boks på urskiven på mit OnePlus Watch 2 viser strømprisen lige nu med nettarif, afgifter og moms.
+Farven skifter efter prisen, og de kommende timer kan ses på en liste.
 
-- **Teknik:** Kotlin, Wear OS-komplikation med tidsplan, WorkManager, åbne data fra Energi Data Service
-- **Udfordringer jeg løste:** uret sendte data via telefonen i stedet for WiFi, tjenesten afviste for mange
-  kald (venter nu pænt), og baggrundshentningen blev afbrudt
-- **Strømvenligt:** henter kun priser 4 gange i døgnet, prisen skifter selv hver time
+- **Teknik:** Kotlin, Wear OS, WorkManager og data fra Energi Data Service
+- **Udfordringer:** WiFi-forbindelse, begrænsning af kald til pristjenesten og hentning i baggrunden
+- **Strømvenligt:** priser hentes fire gange i døgnet og skifter automatisk hver time
 - 📂 Repo: [nbjerre/elpris-ur](https://github.com/nbjerre/elpris-ur)
 
 <p>
@@ -36,49 +35,83 @@ med alt inkluderet (spotpris, nettarif, afgifter og moms). Buen skifter fra grø
   <img src="billeder/elpris-liste.png" width="260" alt="Liste med elpriser for de næste timer">
 </p>
 
-## 🎁 Gift Grab (browserspil)
-Et pakkespil til julebordet med terninger, swipe og en hemmelig timer, og en kampagne mod Julemanden.
-6 kapitler og 18 baner. Balanceret efter playtest og pakket til udgivelse.
+## 🥔 Kartoffelkontrol og Kartoffelappen
+Mit eget kontrolcenter til AI-assisteret udvikling. Jeg samler projekter, samtaler og opgaver i en
+webapp til PC og telefon og kan bruge navngivne hjælpere med hver deres opgaver.
 
-- **Teknik:** HTML, CSS og JavaScript, virker på mobil
-- **Proces:** idé → prototype → playtest → balancering → udgivelse (version 1.1)
+- **Overblik:** projektfaner, kanban-tavle, noter og daglig morgenstatus
+- **Fjernstyring:** en Raspberry Pi kan tænde og slukke PC'en via netværket
+- **Teknik:** Python, HTML, CSS, JavaScript, Git, Tailscale og Windows-opgaver
+
+## 📊 Budget Dashboard
+Et lokalt budgetoverblik til PC og telefon på hjemmenetværket. Det samler planlagte udgifter,
+bankposter samt strøm- og soldata og gør det muligt at sammenligne planen med de faktiske betalinger.
+
+- **Teknik:** Node.js, HTML, CSS og JavaScript
+- **Privatliv:** personlige bankfiler og budgetoplysninger holdes uden for Git-repoet
+
+## 🥕 Madplan
+En lokal webapp, der laver ugens aftensmad og indkøbsliste ud fra opskrifter og tilbud fra Lidl,
+Netto og REMA 1000. Man kan vælge butikker og antal personer, bytte retter og krydse varer af.
+
+- **Teknik:** Node.js, HTML, CSS og JavaScript
+- **Udfordring:** at matche tilbud med råvarer og tage højde for tilbuddenes datoer og vilkår
+
+## 🎬 GTA Clipper og Social-kartoffel
+Et system, der finder GTA-klip fra Twitch, bruger chataktivitet til at vælge interessante øjeblikke
+og laver dem om til lodrette videoer. Det understøtter opslag på TikTok, YouTube Shorts og Instagram.
+En lokal AI hjælper med kommentarer og rapporter.
+
+- **Teknik:** Python, FFmpeg, platformenes API'er, Ollama og planlagte opgaver
+- **Arbejdsgang:** klip uden bekræftet tilladelse sendes til gennemgang
+
+## 🌍 8 Facts – dokumentarvideoer
+Et lokalt program, der laver dokumentarvideoer om lande ud fra et manuskript med otte historier.
+Det finder billeder med brugbare licenser, laver speak og undertekster og bygger lange videoer og Shorts.
+
+- **Teknik:** Python, FFmpeg, tale- og undertekstmodeller samt billedkilder med licensoplysninger
+- **Arbejdsgang:** en kontrolside lader mig gennemgå billeder og genbruge færdige dele ved rettelser
+
+## 🏠 Smart hjem som gave
+Et smart hjem sat op som gave med Home Assistant i Docker på en strømbesparende mini-PC og en
+vægtablet med eget dashboard.
+
+- **Dashboard:** klikbar plantegning til lys og varme, elpriser, kameraer og vejr
+- **Smart detalje:** tablet-opladning styres for at skåne batteriet
+- **Teknik:** Home Assistant, Docker Compose, Portainer, Debian, YAML og Mushroom-kort
+
+## 🎁 Gift Grab (browserspil)
+Et mobilvenligt pakkespil med terninger, swipe, en hemmelig timer og en kampagne mod Julemanden.
+Det har 6 kapitler og 18 fester og er pakket til udgivelse.
+
+- **Teknik:** HTML, CSS og JavaScript
+- **Proces:** idé, prototype, playtest og justering af spillets sværhedsgrad
 
 <img src="billeder/gift-grab.png" width="560" alt="Skærmbilleder fra Gift Grab: butik, spillebord, kampagnekort og sejrsskærm">
 
-## 🎬 Automatisk indholdskæde til sociale medier
-Et system, der henter klip fra Twitch, vælger de bedste ud fra hvor mange forskellige seere
-der jubler i chatten, laver dem om til lodret format og poster dem på TikTok, YouTube Shorts og Instagram.
-En lokal AI (kører på min egen maskine) svarer på kommentarer og laver rapporter.
+## ⚔️ Space Viking Attack
+Et browserspil med tre vikinger, seks planeter med hver sin boss, opgraderinger, butik og gemte fremskridt.
+Spillet har også et Android-projekt med materialer til en mulig udgivelse på Google Play.
 
-- **Teknik:** Python, FFmpeg, platformenes API'er, Ollama (lokal AI), planlagte opgaver
+- **Teknik:** HTML, CSS, JavaScript og Android
+- **Proces:** illustrationer, menuer og spiltest i browseren. Test på en rigtig telefon og udgivelse er næste skridt.
 
-## ✈️ Modelfly-dogfighter (3D-spil, i gang)
-Et 3D-spil, hvor små modelfly kæmper indendørs i et børneværelse.
-Roguelite med extraction: flyv ud, saml dele op og kom hjem i live.
+## 📖 Magiens Eventyrbog
+En interaktiv eventyrbog til tablet, hvor barnet vælger udstyr for at hjælpe en ridder gennem en
+magisk historie. Historien reagerer på valgene og kan læses højt med en dansk browserstemme.
 
-- **Teknik:** Godot 4, GDScript, Blender (low-poly modeller), AI-assisteret udvikling via MCP
-- **Proces:** spildesign-dokument → prototype → playtest, styret efter min egen procesbog fra idé til Google Play
+- **Teknik:** HTML, CSS, JavaScript og en webapp, der kan bruges offline efter installation via HTTPS
 
-## 🥔 Kartoffelkontrol (eget AI-kontrolcenter, bruges dagligt)
-Mit eget AI-kontrolcenter: et hold af navngivne AI-hjælpere (Claude Code-agenter og skills),
-der bygger, tester og dokumenterer mine projekter. Én hjælper tester alt i en rigtig browser,
-før det godkendes, og en anden giver mig et morgenoverblik over alle projekter.
+## ✈️ Modelfly-spillet (3D, under udvikling)
+Et 3D-spil med små modelfly i et hus. Første udgave har flyvning, fjendefly, bølger, dele og
+opgraderinger. Man kan flyve tilbage til hangaren for at gemme de dele, man har samlet.
 
-- **Webapp til telefon og PC:** chat med hjælperne, kanban-tavle, projektoverblik og morgenstatus
-- **Fjernstyring:** tænd PC'en hjemmefra (Wake-on-LAN) og sluk den igen via en Raspberry Pi
-- **Teknik:** Python-server, HTML/JavaScript (PWA), Raspberry Pi/Linux, Tailscale, Claude Code, Git, cron og Windows-opgaver
-
-## 🏠 Smart hjem som gave
-Et komplet smart hjem bygget som gave: Home Assistant i Docker på en lydløs, strømbesparende
-mini-PC (Dell Wyse 5070) og en væg-tablet i kiosk-tilstand med eget dashboard.
-
-- **Dashboard:** klikbar plantegning til lys og varme, elpriser med billigste tid til at lade elbilen, kameraer og vejr
-- **Smart detalje:** tablettens batteri holdes automatisk mellem 20 og 80 %, så det holder længere
-- **Overlevering:** sat op til en anden person, med vejledning
-- **Teknik:** Home Assistant, Docker Compose, Portainer, Debian, YAML, Mushroom-kort, ApexCharts, Nord Pool-elpriser
+- **Teknik:** Godot 4, GDScript og Blender
+- **Proces:** jeg bygger og finjusterer flyvningen og husets indretning, mens spillet udvikles fase for fase
 
 ---
 
 ## Kompetencer
-AI-assisteret udvikling (Claude Code) · Machine learning (PyTorch, reinforcement learning) · Automatisering · Python · C#/.NET · Godot · Kotlin/Android · HTML/JavaScript ·
+AI-assisteret udvikling · Machine learning (PyTorch, reinforcement learning) · Automatisering ·
+Python · C#/.NET · Godot · Blender · Kotlin/Android · HTML/CSS/JavaScript · Node.js ·
 Raspberry Pi og Linux · Docker · Home Assistant · Test på rigtige enheder · Projektstyring fra idé til udgivelse
