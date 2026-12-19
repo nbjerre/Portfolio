@@ -14,13 +14,13 @@ kan jeg vise frem ved en samtale.
 3. [Elpris på uret](#elpris-paa-uret)
 4. [Budget Dashboard](#budget-dashboard)
 5. [Madplan](#madplan)
-6. [GTA Clipper og Social-kartoffel](#gta-clipper)
-7. [8 Facts](#8-facts)
-8. [Smart hjem som gave](#smart-hjem)
-9. [Gift Grab](#gift-grab)
-10. [Space Viking Attack](#space-viking-attack)
-11. [Magiens Eventyrbog](#magiens-eventyrbog)
-12. [Modelfly-spillet](#modelfly-spillet)
+6. [Smart hjem som gave](#smart-hjem)
+7. [Gift Grab](#gift-grab)
+8. [Space Viking Attack](#space-viking-attack)
+9. [Magiens Eventyrbog](#magiens-eventyrbog)
+10. [Modelfly-spillet](#modelfly-spillet)
+11. [GTA Clipper og Social-kartoffel](#gta-clipper)
+12. [8 Facts](#8-facts)
 
 ---
 
@@ -104,25 +104,6 @@ Netto og REMA 1000. Man kan vælge butikker og antal personer, bytte retter og k
 - **Teknik:** Node.js, HTML, CSS og JavaScript
 - **Udfordring:** at matche tilbud med råvarer og tage højde for tilbuddenes datoer og vilkår
 
-<a name="gta-clipper"></a>
-
-## 🎬 GTA Clipper og Social-kartoffel
-Et system, der finder GTA-klip fra Twitch, bruger chataktivitet til at vælge interessante øjeblikke
-og laver dem om til lodrette videoer. Det understøtter opslag på TikTok, YouTube Shorts og Instagram.
-En lokal AI hjælper med kommentarer og rapporter.
-
-- **Teknik:** Python, FFmpeg, platformenes API'er, Ollama og planlagte opgaver
-- **Arbejdsgang:** klip uden bekræftet tilladelse sendes til gennemgang
-
-<a name="8-facts"></a>
-
-## 🌍 8 Facts – dokumentarvideoer
-Et lokalt program, der laver dokumentarvideoer om lande ud fra et manuskript med otte historier.
-Det finder billeder med brugbare licenser, laver speak og undertekster og bygger lange videoer og Shorts.
-
-- **Teknik:** Python, FFmpeg, tale- og undertekstmodeller samt billedkilder med licensoplysninger
-- **Arbejdsgang:** en kontrolside lader mig gennemgå billeder og genbruge færdige dele ved rettelser
-
 <a name="smart-hjem"></a>
 
 ## 🏠 Smart hjem som gave
@@ -169,6 +150,25 @@ opgraderinger. Man kan flyve tilbage til hangaren for at gemme de dele, man har 
 
 - **Teknik:** Godot 4, GDScript og Blender
 - **Proces:** jeg bygger og finjusterer flyvningen og husets indretning, mens spillet udvikles fase for fase
+
+<a name="gta-clipper"></a>
+
+## 🎬 GTA Clipper og Social-kartoffel
+Et system, der finder GTA-klip fra Twitch, bruger chataktivitet til at vælge interessante øjeblikke
+og laver dem om til lodrette videoer. Det understøtter opslag på TikTok, YouTube Shorts og Instagram.
+En lokal AI hjælper med kommentarer og rapporter.
+
+- **Teknik:** Python, FFmpeg, platformenes API'er, Ollama og planlagte opgaver
+- **Arbejdsgang:** klip uden bekræftet tilladelse sendes til gennemgang
+
+<a name="8-facts"></a>
+
+## 🌍 8 Facts – dokumentarvideoer
+Et lokalt program, der laver dokumentarvideoer om lande ud fra et manuskript med otte historier.
+Det finder billeder med brugbare licenser, laver speak og undertekster og bygger lange videoer og Shorts.
+
+- **Teknik:** Python, FFmpeg, tale- og undertekstmodeller samt billedkilder med licensoplysninger
+- **Arbejdsgang:** en kontrolside lader mig gennemgå billeder og genbruge færdige dele ved rettelser
 
 ---
 
