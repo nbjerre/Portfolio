@@ -9,6 +9,36 @@ kan jeg vise frem ved en samtale.
 
 ---
 
+## 🥔 Kartoffelappen – mit AI-kontrolcenter
+
+Jeg har bygget en webapp til PC og telefon, hvor jeg samler projekter, samtaler og opgaver.
+Her styrer jeg AI-assisteret udvikling med Claude Code eller Codex. Jeg vælger projekt og den
+hjælper, jeg vil tale med, og følger arbejdet i chatten. Kontoret viser holdet og den fælles viden.
+
+### Agenter og skills
+
+- **Agenter** har hver deres rolle og instruktioner. Lup-Lis gennemgår større ændringer og tester
+  dem, Godot-Gunnar hjælper med spil i Godot, og Blender-Bo arbejder med 3D-modeller.
+  Selvstændige agenter kan starte med deres egen kontekst til en afgrænset opgave.
+- **Skills** er genbrugelige opskrifter i Markdown. De beskriver, hvordan en opgave løses,
+  eksempelvis fejlfinding, planlægning eller tekstarbejde. En agent kan bruge flere skills,
+  og de samme opskrifter kan bruges på tværs af projekter.
+
+### Fælles viden med Obsidian
+
+Under Kontoret kan jeg søge i og redigere noter, se forbindelser mellem dem og finde tidligere
+versioner i Git. Noterne ligger som almindelige Markdown-filer i `knowledge/` og kan også
+åbnes i Obsidian. Appen opdager ændringer udefra og bevarer min ugemte tekst ved konflikt.
+
+### Værktøjer via MCP
+
+MCP (Model Context Protocol) forbinder AI-hjælperne med værktøjer. Eksempelvis kan
+Godot-Gunnar arbejde i Godot, og Blender-Bo kan bygge og eksportere 3D-modeller via BlenderMCP,
+når de relevante forbindelser er sat op.
+
+- **Arbejdsgang:** projektvalg, Kanban, chat og Git-gemning pr. projekt
+- **Teknik:** Python, Node.js, HTML, CSS, JavaScript, Git, Markdown og Tailscale
+
 ## 🤖 AI Survival Agent (machine learning)
 En AI-agent, der selv lærer at overleve i 30 minutter i et spil, jeg har lavet i Godot.
 Agenten styres af et neuralt netværk og lærer ved forsøg og fejl med Deep Q-Learning.
@@ -34,14 +64,6 @@ Farven skifter efter prisen, og de kommende timer kan ses på en liste.
   <img src="billeder/elpris-urskive.png" width="260" alt="Urskive med elprisen nu i midten">
   <img src="billeder/elpris-liste.png" width="260" alt="Liste med elpriser for de næste timer">
 </p>
-
-## 🥔 Kartoffelkontrol og Kartoffelappen
-Mit eget kontrolcenter til AI-assisteret udvikling. Jeg samler projekter, samtaler og opgaver i en
-webapp til PC og telefon og kan bruge navngivne hjælpere med hver deres opgaver.
-
-- **Overblik:** projektfaner, kanban-tavle, noter og daglig morgenstatus
-- **Fjernstyring:** en Raspberry Pi kan tænde og slukke PC'en via netværket
-- **Teknik:** Python, HTML, CSS, JavaScript, Git, Tailscale og Windows-opgaver
 
 ## 📊 Budget Dashboard
 Et lokalt budgetoverblik til PC og telefon på hjemmenetværket. Det samler planlagte udgifter,
